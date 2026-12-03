@@ -1,0 +1,19 @@
+.logo {
+  display: inline-block;
+  flex: none;
+  border-radius: 50%;
+  corner-shape: round;
+  object-fit: cover;
+  border: 1px solid color-mix(in srgb, var(--dsw-alias-brand-primary) 45%, transparent);
+  box-shadow: 0 0 10px color-mix(in srgb, var(--dsw-alias-brand-primary) 26%, transparent);
+  background: var(--dsw-alias-bg-base);
+  vertical-align: middle;
+}
+
+.glow {
+  border-width: 1.5px;
+  border-color: color-mix(in srgb, var(--dsw-alias-brand-primary) 65%, transparent);
+  box-shadow:
+    0 0 18px color-mix(in srgb, var(--dsw-alias-brand-primary) 35%, transparent),
+    0 0 36px color-mix(in srgb, var(--dsw-alias-brand-primary) 16%, transparent);
+}

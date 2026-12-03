@@ -1,11 +1,11 @@
 {
-  "name": "DeepSeek Harness",
-  "short_name": "DSH",
+  "name": "Job Hunter",
+  "short_name": "Job Hunter",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#ffffff",
+  "background_color": "#040a08",
+  "theme_color": "#040a08",
   "icons": [
     {
       "src": "icon-192.png",

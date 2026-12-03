@@ -63,15 +63,16 @@
   align-self: flex-start;
   margin-top: 2px;
   padding: 1px 7px 0;
-  border: 0.5px solid var(--dsw-alias-interactive-bg-hover);
+  border: 0.5px solid color-mix(in srgb, var(--dsw-alias-brand-primary) 35%, transparent);
   border-radius: 999px;
   corner-shape: round;
   background: var(--dsw-alias-state-business-tertiary);
-  color: var(--dsw-alias-label-primary-bluish);
+  color: var(--dsw-alias-brand-primary);
   font-family: var(--ds-font-family-code);
   font-size: 12px;
   line-height: 18px;
   font-weight: 500;
+  letter-spacing: 0.04em;
   white-space: nowrap;
 }
 

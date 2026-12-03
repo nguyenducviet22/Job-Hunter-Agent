@@ -19,13 +19,13 @@
 }
 
 body[data-ds-dark-theme] {
-  --shiki-token-constant: #4dabf7;
-  --shiki-token-string: #69db7c;
-  --shiki-token-comment: #adb5bd;
-  --shiki-token-keyword: #faa2c1;
-  --shiki-token-parameter: #ffa94d;
-  --shiki-token-function: #b197fc;
-  --shiki-token-string-expression: #8ce99a;
-  --shiki-token-punctuation: #ced4da;
-  --shiki-token-link: #74c0fc;
+  --shiki-token-constant: #7dffda;
+  --shiki-token-string: #00ffaa;
+  --shiki-token-comment: #4a7c66;
+  --shiki-token-keyword: #34d399;
+  --shiki-token-parameter: #a7f3d0;
+  --shiki-token-function: #00e599;
+  --shiki-token-string-expression: #6ee7b7;
+  --shiki-token-punctuation: #8ac9b0;
+  --shiki-token-link: #00ffaa;
 }

@@ -18,3 +18,24 @@
   filter: grayscale(1);
   font-family: var(--ds-font-family-code);
 }
+
+.watermarkWrap {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.watermark {
+  width: min(520px, 68vmin);
+  height: min(520px, 68vmin);
+  object-fit: contain;
+  opacity: 0.12;
+  filter: saturate(1.15) drop-shadow(0 0 42px color-mix(in srgb, var(--dsw-alias-brand-primary) 18%, transparent));
+  -webkit-mask-image: radial-gradient(circle at center, #000 35%, transparent 74%);
+  mask-image: radial-gradient(circle at center, #000 35%, transparent 74%);
+  user-select: none;
+}
